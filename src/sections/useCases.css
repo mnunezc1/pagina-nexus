@@ -1,0 +1,31 @@
+.use-cases-section {
+  background: var(--bg-carbon);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.use-case-card {
+  padding: 2.5rem;
+}
+
+.use-case-card .h3-title {
+  font-size: 1.25rem;
+}
+
+.case-tag {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  background: rgba(0, 195, 255, 0.1);
+  color: var(--accent-cyan);
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 1px solid rgba(0, 195, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+  .use-cases-grid {
+    grid-template-columns: 1fr;
+  }
+}

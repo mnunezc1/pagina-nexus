@@ -1,0 +1,46 @@
+.value-prop-section {
+  background: var(--bg-carbon);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  position: relative;
+}
+
+.max-w-2xl {
+  max-width: 42rem;
+}
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.value-prop-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border-subtle);
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  transition: transform var(--transition-normal), background var(--transition-normal);
+  height: 100%;
+}
+
+.value-prop-card:hover {
+  background: rgba(255, 255, 255, 0.04);
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.icon-wrapper svg {
+  width: 48px;
+  height: 48px;
+}
+
+@media (max-width: 1024px) {
+  .value-prop-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .value-prop-grid {
+    grid-template-columns: 1fr;
+  }
+}
